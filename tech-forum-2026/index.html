@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026 未來科技論壇</title>
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <style>
+    /* 自定義樣式 */
+    .hero-section {
+      min-height: 100vh;
+      background: linear-gradient(rgba(15, 32, 39, 0.85), rgba(44, 83, 100, 0.85)), 
+                  url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=2072&auto=format&fit=crop');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-align: center;
+    }
+    section { padding: 80px 0; }
+    .card { transition: transform 0.3s; border: none; box-shadow: 0 4px 15px rgba(0,0,0,0.1); overflow: hidden; }
+    .card:hover { transform: translateY(-10px); }
+    
+    .card-img-top {
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .speaker-img { 
+      width: 150px; 
+      height: 150px; 
+      object-fit: cover; 
+      border: 5px solid rgba(255,255,255,0.2);
+    }
+    
+    /* 讓講者連結在深色模式下更清晰 */
+    .speaker-link {
+      color: inherit;
+      transition: color 0.2s;
+    }
+    .speaker-link:hover {
+      color: #0d6efd;
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">TECH 2026</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#agenda">議程</a></li>
+          <li class="nav-item"><a class="nav-link" href="#speakers">講者</a></li>
+          <li class="nav-item"><a class="nav-link" href="#info">活動資訊</a></li>
+          <li class="nav-item"><a class="btn btn-primary ms-lg-3" href="#contact">立即報名</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero-section d-flex align-items-center text-center text-white">
+    <div class="container" data-aos="fade-up">
+      <h1 class="display-1 fw-bold">2026 未來科技論壇</h1>
+      <p class="lead mb-4">探索 AI、量子計算與永續能源的交匯點</p>
+      <a href="#agenda" class="btn btn-outline-light btn-lg">查看議程</a>
+    </div>
+  </section>
+
+  <section id="agenda" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center mb-5 fw-bold" data-aos="fade-right">活動議程</h2>
+      <div class="row g-4">
+        <div class="col-md-4" data-aos="flip-left">
+          <div class="card h-100 shadow-sm">
+            <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=800&auto=format&fit=crop" class="card-img-top" alt="AI">
+            <div class="card-body">
+              <h5 class="text-primary fw-bold">09:00 - 10:30</h5>
+              <h4 class="fw-bold">AI 進化論</h4>
+              <p class="text-muted">探討生成式 AI 在 2026 年的商務應用與未來趨勢。</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="flip-left" data-aos-delay="100">
+          <div class="card h-100 shadow-sm">
+            <img src="https://images.unsplash.com/photo-1635070041078-e363dbe005cb?q=80&w=800&auto=format&fit=crop" class="card-img-top" alt="Quantum">
+            <div class="card-body">
+              <h5 class="text-primary fw-bold">11:00 - 12:30</h5>
+              <h4 class="fw-bold">量子飛躍</h4>
+              <p class="text-muted">分析量子計算如何改變資訊安全與藥物開發的遊戲規則。</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="flip-left" data-aos-delay="200">
+          <div class="card h-100 shadow-sm">
+            <img src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?q=80&w=800&auto=format&fit=crop" class="card-img-top" alt="Energy">
+            <div class="card-body">
+              <h5 class="text-primary fw-bold">14:00 - 15:30</h5>
+              <h4 class="fw-bold">綠能新紀元</h4>
+              <p class="text-muted">探索 2050 淨零排放目標下的新能源儲存方案。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="speakers" class="py-5">
+    <div class="container" data-aos="zoom-in">
+      <h2 class="text-center mb-5 fw-bold">重量級講者</h2>
+      <div id="speakerCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+          
+          <div class="carousel-item active text-center">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop" class="rounded-circle mb-3 speaker-img" alt="Speaker 1">
+            <h4 class="fw-bold">
+              <a href="speaker-alexander.html" class="speaker-link text-decoration-none">Dr. Alexander Chen</a>
+            </h4>
+            <p class="text-primary fw-bold">量子計算首席研究員</p>
+            <p class="text-muted px-5">致力於開發下一代量子演算法，擁有超過 15 年的物理研究經驗。</p>
+          </div>
+
+          <div class="carousel-item text-center">
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&h=400&fit=crop" class="rounded-circle mb-3 speaker-img" alt="Speaker 2">
+            <h4 class="fw-bold">
+              <a href="speaker-sarah.html" class="speaker-link text-decoration-none">Prof. Sarah Jenkins</a>
+            </h4>
+            <p class="text-primary fw-bold">AI 倫理與架構專家</p>
+            <p class="text-muted px-5">曾任矽谷多家科技巨頭顧問，專注於生成式 AI 的負責任開發。</p>
+          </div>
+
+          <div class="carousel-item text-center">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&h=400&fit=crop" class="rounded-circle mb-3 speaker-img" alt="Speaker 3">
+            <h4 class="fw-bold">
+              <a href="speaker-musen.html" class="speaker-link text-decoration-none">林木森 博士</a>
+            </h4>
+            <p class="text-primary fw-bold">永續能源工程師</p>
+            <p class="text-muted px-5">深耕綠色氫能與儲能系統，致力於達成 2050 零碳排放目標。</p>
+          </div>
+
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#speakerCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon bg-dark rounded-circle"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#speakerCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon bg-dark rounded-circle"></span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section id="info" class="bg-light py-5">
+    <div class="container">
+      <h2 class="text-center mb-5 fw-bold" data-aos="fade-up">活動資訊</h2>
+      <div class="row g-4 text-center text-md-start">
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="p-4 bg-white border rounded shadow-sm h-100">
+            <h4 class="text-primary mb-3">🚗 交通方式</h4>
+            <img src="https://images.unsplash.com/photo-1431540015161-0bf868a2d407?q=80&w=800&auto=format&fit=crop" class="img-fluid rounded mb-3" alt="Venue">
+            <p><strong>地點：</strong> 台北國際會議中心 (TICC)</p>
+            <p class="small">捷運：搭乘淡水信義線至「台北 101/世貿站」1 號出口，步行 2 分鐘。</p>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="p-4 bg-white border rounded shadow-sm h-100">
+            <h4 class="text-primary mb-3">📍 地理位置</h4>
+            <div class="ratio ratio-16x9 border rounded overflow-hidden shadow-sm">
+              <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3615.011885994348!2d121.5582963760447!3d25.03366403830421!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3442abb6da10a11f%3A0x334b07584bc5e985!2z5Y-w5YyX5ZyL6Zqb5pyD6K2w5Lit5b-D!5e0!3m2!1szh-TW!2stw!4v1700000000000!5m2!1szh-TW!2stw" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy">
+              </iframe>
+            </div>
+            <p class="mt-3 mb-0 text-muted small text-center">台北市信義區信義路五段 1 號</p>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+          <div class="p-4 bg-white border rounded shadow-sm h-100">
+            <h4 class="text-primary mb-3">🏨 住宿優惠</h4>
+            <p>憑論壇報名證明，入住合作飯店享 85 折優惠：</p>
+            <ul class="list-unstyled">
+              <li class="mb-2">📍 <strong>君悅酒店</strong> (步行 1 分鐘)</li>
+              <li>📍 <strong>寒舍艾美</strong> (步行 10 分鐘)</li>
+            </ul>
+            <div class="mt-auto pt-3">
+               <span class="badge bg-success text-white">優惠限定：2026/01/01 - 01/10</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="py-5 bg-dark text-white">
+    <div class="container" data-aos="fade-up">
+      <div class="row justify-content-center">
+        <div class="col-md-6">
+          <h2 class="text-center mb-4 fw-bold">聯繫我們</h2>
+          <form>
+            <div class="mb-3"><input type="text" class="form-control" placeholder="姓名" required></div>
+            <div class="mb-3"><input type="email" class="form-control" placeholder="電子郵件" required></div>
+            <div class="mb-3"><textarea class="form-control" rows="4" placeholder="您的訊息" required></textarea></div>
+            <button type="submit" class="btn btn-primary w-100 fw-bold">送出報名資訊</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="text-center py-4 bg-black text-white-50 border-top border-secondary">
+    <p>© 2026 Future Tech Summit. All rights reserved.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    // 初始化 AOS 動畫框架
+    AOS.init({
+      duration: 1000,
+      once: true
+    });
+  </script>
+  <script type="module" src="main.js"></script>
+</body>
+</html>
